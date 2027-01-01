@@ -9,7 +9,7 @@
   },
   "author": "Patrick Kollitsch (David's Neighbour)",
   "devDependencies": {
-    "@cspell/dict-en-gb": "5.0.38",
+    "@cspell/dict-en-gb": "5.0.41",
     "@types/node": "26.6.11",
     "cspell": "10.7.0",
     "typescript": "7.0.2"
